@@ -32,6 +32,5 @@ Let's explaore a bit more, shall we!?
 
 Let's see the first application how 
 1. send message:
-      How to wrie a CAPL script:
-   
-      How will the script work: 
+   How to write a CAPL script:
+   How will the script work: 
