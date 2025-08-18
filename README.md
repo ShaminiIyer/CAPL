@@ -6,7 +6,7 @@
  
  <img width="482" height="365" alt="image" src="https://github.com/user-attachments/assets/069ff079-fe51-4f9e-9454-7bab1b325746" />
 
-So as mentioned before CAPL is "event" drive and similar to C;
+So as mentioned before CAPL is "event" driven and similar to C;
 But they differ in purpose, scope and feature. 
 Here is the comparison between C and CAPL
 
