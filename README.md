@@ -26,9 +26,10 @@ So what are the applications?
 3. analyse the timing parameters
 4. write the data
 5. read the data
-etc..........
 
-Let's explaore a bit more, shall we!?
+etc...etc...etc..........
+
+Let's explore a bit more, shall we!?
 
 Let's see the first application how 
 1. send message:
